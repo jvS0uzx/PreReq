@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/img/ucsal.png" alt="UCSal - Universidade Católica do Salvador" width="320">
+</p>
+
 # PreReq - Guia de Requerimentos UCSal
 
 [![CI](https://github.com/jvS0uzx/PreReq/actions/workflows/ci.yml/badge.svg)](https://github.com/jvS0uzx/PreReq/actions/workflows/ci.yml)
